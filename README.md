@@ -19,7 +19,7 @@
 <p align="left">
 <h4 align="left">Connect here:</h4>
 <a href="https://x.com/vee42o" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vee42o" height="20" width="30" /></a>
-<a href="https://www.linkedin.com/in/vaibhav-satish-35061b1ba/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vaibhav-satish" height="20" width="30" /></a>
+<a href="https://www.linkedin.com/in/vaibhavsatish/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vaibhav-satish" height="20" width="30" /></a>
 </p>
 
 
