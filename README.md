@@ -2,7 +2,7 @@
 
 <img align="right" alt="Coding" width="400" src="https://i.gifer.com/6Hmb.gif">
 
-#### 🌱 I’m all for **AI Safety**
+#### 🌱 All for **AI Safety**
 📫 **vaibhav.s8ish@gmail.com** | [portfolio](https://vaibhavsatish-research.vercel.app/) | [cv](https://drive.google.com/file/d/1Awurh7Aj57mRm8go-LkDYTpA1b478hZZ/view?usp=sharing)
 
 <h4>Working Papers (3):</h4>
