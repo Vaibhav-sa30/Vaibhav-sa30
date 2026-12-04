@@ -10,9 +10,9 @@
 
 <small>
 <ul>
-<li>Auditing Algorithmic Moderation: Bias, Internal Signals, and Social Feedback in Online Comment [[link](https://docs.google.com/document/d/1hnF92Q7qo8Hk64svdUmpZivN1_M8TjQf/edit?usp=sharing&ouid=104211545336322804054&rtpof=true&sd=true)]</li>
-<li>RaiFlow: A Compliance-as-Code Framework for Operationalising AI Legal Accountability in Continuous Deployment Pipelines [[link](https://docs.google.com/document/d/1k1nOjDDUMOq2nCwQvhZ6RzWLQZxX_fE7/edit?usp=sharing&ouid=104211545336322804054&rtpof=true&sd=true)]</li>
-<li>Auditing Algorithmic Moderation: Bias, Internal Signals, and Social Feedback in Online Comment Classification [[link](https://docs.google.com/document/d/1AvANA5Hvz6AGAWclNGGH1K_4qqjp-kbI)]</li>
+<li>Auditing Algorithmic Moderation: Bias, Internal Signals, and Social Feedback in Online Comment [link](https://docs.google.com/document/d/1hnF92Q7qo8Hk64svdUmpZivN1_M8TjQf/edit?usp=sharing&ouid=104211545336322804054&rtpof=true&sd=true)</li>
+<li>RaiFlow: A Compliance-as-Code Framework for Operationalising AI Legal Accountability in Continuous Deployment Pipelines [link](https://docs.google.com/document/d/1k1nOjDDUMOq2nCwQvhZ6RzWLQZxX_fE7/edit?usp=sharing&ouid=104211545336322804054&rtpof=true&sd=true)</li>
+<li>Auditing Algorithmic Moderation: Bias, Internal Signals, and Social Feedback in Online Comment Classification [link](https://docs.google.com/document/d/1AvANA5Hvz6AGAWclNGGH1K_4qqjp-kbI)</li>
 </ul>
 </small>
 
